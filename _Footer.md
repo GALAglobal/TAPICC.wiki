@@ -1,1 +1,1 @@
-Here is a lovely custom footer from Laura.
+Here is a lovely custom footer by Laura.
