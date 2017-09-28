@@ -6,7 +6,7 @@ Since Workgroup 1 is supposed to deal with business requirements, we should focu
 1. The “wrapper”, in other words the meta data about the process, not the data to be translated or moved around.
 GALA published this diagram:
 
-![GALA model of stakeholders](https://github.com/GALAglobal/TAPICC.wiki.git/GALAmodel.png)
+![GALA model of stakeholders](https://github.com/GALAglobal/TAPICC/GALAmodel.png)
 
 The logos shown here are household names or placeholders of applications to be connected. If you categorize them, you end up with a list like this:
 * Translation Memories
