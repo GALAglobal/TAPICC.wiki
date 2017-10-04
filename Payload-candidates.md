@@ -1,0 +1,1 @@
+This is a catalogue of potential data structures to be included in payload. 
