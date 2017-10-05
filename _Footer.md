@@ -1,1 +1,1 @@
-Here is a lovely custom footer by Laura.
+https://www.gala-global.org/tapicc-translation-api-class-and-cases-initiative
