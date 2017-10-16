@@ -1,3 +1,1 @@
-Welcome to the TAPICC wiki!
-
-Howdy
+TAPICC is an industry initiative supported by GALA, TAUS, and LT-Innovate to tackle the challenge of translation industry APIs. All stakeholders of the localization industry: clients, technologically-advanced LSPs, tools vendors, research, and education players are invited to join the discussion about this important industry initiative.
