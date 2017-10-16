@@ -1,1 +1,1 @@
-https://www.gala-global.org/tapicc-translation-api-class-and-cases-initiative
+[Translation API Class and Cases Initiative](https://www.gala-global.org/tapicc-translation-api-class-and-cases-initiative)
