@@ -9,3 +9,5 @@ This is a catalogue of potential data structures to be included in payload.
 |Style guide||||
 |Arbitrary binary files|Multimedia, resource files, …||Exchange between CMS and Extractor|
 |Metadata|Payload related data not included in WG1 scope|2||
+
+XLIFF2 is able to [incorporate many of the above data](https://github.com/GALAglobal/TAPICC/wiki/XLIFF2-payload-capabilities).
