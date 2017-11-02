@@ -18,4 +18,6 @@ The following use case-like descriptions are based on responses from the "Specif
 * To describe the interaction between CMS and TMS. EG. how to push content from a CMS and ingest into TMS. How to describe source and target locales (possibly this is covered by the metadata group?) How to push translated content back to CMS.
 * CMS to TMS, CMS to CAT Tool, TMS to CAT Tool, Content Tool (MS Office, Adobe CC, ...) to TMS, Content Tool to CAT Tool
 
+* Option to digitally sign assets sent from CMS<->TMS to ensure integrity of data in transit.
+
 --- END ---
