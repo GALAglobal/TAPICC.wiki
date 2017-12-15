@@ -6,6 +6,10 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |---|---|
 |TMS|Translation Management System|
 |QMS|Quality Management System|
+|CMS||
+|DMS||
+|CCMS||
+|TB||
 |TAPICC|Translation API Class and Cases Initiative|
 |XLIFF||
 |CAT||
@@ -14,5 +18,5 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |Translation||
 |Review||
 |Revision||
-|||
+|Agent||
 
