@@ -1,5 +1,3 @@
-# TAPICC Terminology and Concepts
-
 This page contains a glossary of expressions and abbreviations used in TAPICC deliverables.
 
 |Term|Definition|
@@ -9,7 +7,7 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |CMS||
 |DMS||
 |CCMS||
-|TB||
+|TB|Termbase|
 |TAPICC|Translation API Class and Cases Initiative|
 |XLIFF||
 |CAT||
@@ -19,4 +17,7 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |Review||
 |Revision||
 |Agent||
-
+|Localization||
+|Globalization||
+|MT||
+|Bitext||
