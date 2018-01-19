@@ -4,7 +4,7 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |---|---|
 |TMS|Translation Management System|
 |QMS|Quality Management System|
-|CMS||
+|CMS|Content Management System|
 |DMS||
 |CCMS||
 |TB|Termbase|
