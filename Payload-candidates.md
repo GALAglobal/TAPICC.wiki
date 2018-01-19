@@ -2,7 +2,7 @@ This is a catalogue of potential data structures to be included in payload.
 
 |Data|Description|Priority|Linked Use Cases|
 |-|-|-|-|
-|Bitext|XLIFF2|1||
+|Bitext|XLIFF2 core|1||
 |Terminology|[Future revision of TBX](<> "TBX Basic in DCT \(Data Category as Tag\) Style") (not ready)|||
 |Translation Memory|Current version of TMX (1.4b)|||
 |References|Documents in source, target or reference language|||
