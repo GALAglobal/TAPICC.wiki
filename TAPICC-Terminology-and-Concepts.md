@@ -6,7 +6,7 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |QMS|Quality Management System|
 |CMS|Content Management System|
 |DMS||
-|CCMS||
+|CCMS|Components Content Management System|
 |TB|Termbase|
 |TAPICC|Translation API Class and Cases Initiative|
 |XLIFF|XML Localization Interchange File Format|
