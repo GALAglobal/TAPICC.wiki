@@ -9,9 +9,9 @@ This page contains a glossary of expressions and abbreviations used in TAPICC 
 |CCMS||
 |TB|Termbase|
 |TAPICC|Translation API Class and Cases Initiative|
-|XLIFF||
+|XLIFF|XML Localization Interchange File Format|
 |CAT||
-|QA||
+|QA|Quality Assurance|
 |LQA||
 |Translation||
 |Review||
